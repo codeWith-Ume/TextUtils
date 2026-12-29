@@ -4,7 +4,7 @@ import PropTypes from 'prop-types'
 export default function Navbar(props) {
   return (
     <>
-     <nav className="navbar md:navbar-expand bg-1">
+     <nav className="navbar md:navbar-expand-lg navbar-dark bg-dark">
       <div className="container-fluid">
         <a className="navbar-brand" href="/">{props.title}</a>
         <button className="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
@@ -20,21 +20,7 @@ export default function Navbar(props) {
               <li className="nav-item">
                 <a className="nav-link active" aria-current="page" href="/">Home</a>
               </li>
-              <li className="nav-item">
-                <a className="nav-link" href="/">{props.aboutText}</a>
-              </li>
-              <li className="nav-item">
-                <button className="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
-                  Contact
-                </button>
-              </li>
             </ul>
-            <form className="hstack gap-2" role="search">
-              <input className="form-control" type="search" placeholder="Search" aria-label="Search"/>
-              <button className="btn-solid btn-icon theme-secondary" type="submit">
-                <svg className="bi" width="16" height="16"><use href="#search" /></svg>
-              </button>
-            </form>
           </div>
         </dialog>
       </div>
