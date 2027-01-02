@@ -42,6 +42,11 @@ export default function TextForm(props) {
         let newText = '';
         setText(newText);
     }
+    
+    const handleCopyText = () => {
+        let newText = '';
+        setText(newText);
+    }
     const [text , setText] = useState("Enter text here");
     return (
         <>
@@ -57,6 +62,7 @@ export default function TextForm(props) {
             <button className="btn btn primary mx-2" onClick={handleRemoveConsonantsClick}>Remove Consonants</button>
             <button className="btn btn primary mx-2" onClick={handleRemoveDigitClick}>Remove Digits</button>
             <button className="btn btn primary mx-2" onClick={handleClearClick}>Clear Text</button>
+            <button className="btn btn primary mx-2" onClick={handleCopyText}>Copy Text</button>
             <div className="container my-2 mt-10">
                 <h2>Your text summary</h2>
                 <p><b>{text.split(" ").length} words and {text.length} characters.</b></p>
